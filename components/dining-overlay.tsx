@@ -109,6 +109,9 @@ export default function DiningOverlay({ isOpen, onClose, onViewMenu }: DiningOve
             At Corima, our Tasting Menu consists of approximately 7-12 courses and is priced at $140 per person.
           </p>
           <p className="leading-relaxed mb-4" style={{ fontSize: '16px', letterSpacing: '-0.02em' }}>
+            As of January 5, 2027, our tasting menu will be $162 per person. We look forward to welcoming you to Corima.
+          </p>
+          <p className="leading-relaxed mb-4" style={{ fontSize: '16px', letterSpacing: '-0.02em' }}>
             The menu is a seasonal expression of what Northern Mexican cuisine means to Chef Fidel Caballero rooted in tradition, shaped by place, but constantly evolving. The menu changes throughout the year, guided by what is freshest and most vibrant at the farmers market, allowing each dish to tell a story through technique, memory, and ingredients. We often refer to this approach as Progressive Mexican: respectful of heritage but open to reinterpretation and discovery.
           </p>
           <p className="leading-relaxed mb-2" style={{ fontSize: '16px', letterSpacing: '-0.02em' }}>
