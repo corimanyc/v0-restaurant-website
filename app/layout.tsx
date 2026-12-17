@@ -73,6 +73,9 @@ export const metadata: Metadata = {
     },
   },
   category: 'restaurant',
+  verification: {
+    google: 'gAzjqden1ymy1t0zhw290y3XwGIIu5zoDIyBx0nyLVQ',
+  },
 }
 
 export const viewport: Viewport = {
