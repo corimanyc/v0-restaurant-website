@@ -12,38 +12,38 @@ const sectionImages: Record<string, string> = {
 const alaCarteItems = [
   { name: 'Sourdough Flour Tortilla, Recado Negro Butter', price: '9' },
   { name: '+ Golden Osetra Caviar', suffix: ' 8g', indent: true, price: '25' },
-  { name: 'Cucumber, Quelites, Piparra, Melon, Salsa Macha', price: '26' },
-  { name: 'Beef Cecina Tlayuda, Edamame, Salsa Veracruzana, Chapulines', price: '26' },
-  { name: 'Shrimp, English Peas, Wheatgrass Aguachile, Sourdough Miso', price: '28' },
-  { name: 'Sope, Quelites, Wood Ear, Sauce Vin Jaune, Golden Osetra Caviar', price: '36' },
-  { name: 'Surf Clam a la Diabla Toast, Chinese Sausage, Green Tomato', price: '33' },
-  { name: 'Esquites, Mushroom Carnitas, Porcini, Mimolette', price: '35' },
+  { name: 'Chicory, Guacachile, Smoked Manchego, Avocado', price: '27' },
+  { name: 'Beef Cecina Tlayuda, Edamame, Salsa Veracruzana, Chapulines', price: '31' },
+  { name: 'Scallop Crudo, Pickled Oca, Jicama, Totomoxtle, Celery Root', price: '34' },
+  { name: 'Squid Sope, Negi, Komatsuna Pesto, Korean Long Pepper Pipián', price: '32' },
+  { name: 'Razor Clams Zarandeadas, Pig Ear Cueritos, Salsa Bilbaina', price: '34' },
+  { name: 'Surf Clam a la Diabla Toast, Chinese Sausage, Green Tomato', price: '36' },
+  { name: 'Esquites, Mushroom Carnitas, Black Truffle, Mimolette', price: '35' },
   { name: 'Hamachi Collar, Chintextle, Cascabel Aioli, Chives', price: '36' },
   { name: 'Duck Enmoladas, Black Garlic Mole, Chicharron, Cotija', price: '41' },
-  { name: 'Turbot, Epazote Pil-Pil, Spring Onions', price: '56' },
-  { name: 'Squab, Tokyo Turnip Cajeta, Rhubarb, Rompope, Amaranth', price: '62' },
+  { name: 'Dry Aged Duck, Salsify, Korean Long Green Pepper Pipian', price: '54' },
 ]
 
 const wineByGlass = [
   { category: 'Sparkling', items: [
     { name: 'Andre Heucq, Heritage Brut Nature', desc: 'Pinot Meunier • Champagne, FR', price: '29' },
-    { name: 'El Bajio Brut', desc: 'Xarel-lo, Macabeo • Valle de Bernal, MX', price: '19' },
+    { name: 'El Bajio Brut', desc: 'Xarel-lo, Macabeo, Ugni Blanc • Valle de Bernal, MX', price: '19' },
   ]},
   { category: 'White', items: [
     { name: 'Jousset, Premier Rendez-Vous \'23', desc: 'Chenin Blanc • Loire, FR', price: '23' },
     { name: 'Stein, Blauschiefer Trocken \'25', desc: 'Riesling • Mosel, DE', price: '19' },
-    { name: 'Vino Fractura, Colombard \'25', desc: 'Colombard • Valle de Guadalupe, MX', price: '21' },
+    { name: 'Bodegas Henri Lurton \'20', desc: 'Sauvignon Blanc • Valle de San Vincente, MX', price: '21' },
   ]},
   { category: 'Skin Contact', items: [
     { name: 'Bruma, Plan B \'20', desc: 'Chardonnay • Valle de Guadalupe, MX — Orange', price: '21' },
-    { name: 'Romain Le Bars, Tavel \'25', desc: 'Grenache, Cinsault, Syrah • Rhone, FR — Rosé', price: '18' },
+    { name: 'Romain Le Bars, Lirac \'25', desc: 'Mourvedre • Rhone, FR — Rosé', price: '19' },
   ]},
   { category: 'Red', items: [
-    { name: 'Casa Jipi \'25', desc: 'Mexican Nebbiolo • Valle de Guadalupe, MX', price: '21' },
-    { name: 'Envinate, La Santa \'24', desc: 'Negramoll, Listan Negro • Canary Islands, SP', price: '23' },
+    { name: 'Vinos Pijoan, Anniversari \'24', desc: 'Zindandel • Valle de Guadalupe, MX', price: '21' },
+    { name: 'Christian Venier, Printemps \'24', desc: 'Pinot Noir • Loire, FR', price: '23' },
   ]},
   { category: 'Sweet', items: [
-    { name: 'Lenkey, Szamorodni \'18', desc: 'Furmint, Hárslevelű • Tokaj, HU • 3oz', price: '20' },
+    { name: 'Seehof, Westhofen Auslese \'23', desc: 'Riesling, Sylvaner • Rheinhessien, DE • 3oz', price: '20' },
   ]},
   { category: 'Sake', items: [
     { name: 'Kato Sake Works, NY NY', desc: 'Jizake • Brooklyn, NY • 3oz', price: '18' },
@@ -51,26 +51,25 @@ const wineByGlass = [
 ]
 
 const nonAlcoholicItems = [
-  { name: 'Sandia Soda', desc: 'Watermelon, Rind Tepache, Huacatay', price: '15' },
-  { name: 'Mugicha Iced Tea', desc: 'Toasted Barley, Verjus, Coconut', price: '15' },
+  { name: 'Soda de Invierno', desc: 'Watermelon Rind Tepache, Avocado Leaf, Sweet Annie', price: '15' },
+  { name: 'Mugicha Iced Tea', desc: 'Toasted Barley, Verjus, Coconut Water', price: '15' },
   { name: 'Jamaica', desc: 'Hibiscus, Licorice', price: '14' },
-  { name: 'Chuchupaste', desc: 'Aloe Vera, Chuchupaste Root, Gentian, Avocado Leaf', price: '15' },
-  { name: 'Unified Ferments', desc: 'Rhododendron • Brooklyn, NY', price: '14' },
+  { name: 'Unified Ferments', desc: 'Snow Chrysanthemum • Brooklyn, NY', price: '14' },
   { name: 'Copenhagen Sparkling Tea Co', desc: 'Lysegrøn • Copenhagen, DK', price: '18' },
   { name: 'Asahi Super-Dry 0.0', desc: 'Lager • Tokyo, JP', price: '9' },
   { name: 'Mexican Coke', desc: '', price: '4' },
 ]
 
 const cocktailItems = [
-  { name: 'Kaixo', desc: 'House Vermouth, Mahon Gin, Forthave Yellow, Amontillado', price: '20' },
+  { name: 'Kaixo', desc: 'House Vermouth, Gin, Forthave Yellow, Club Soda', price: '20' },
   { name: 'San Pedro', desc: 'Mezcal, Lime, Bitter Orange, Agave, Nopales', price: '20' },
-  { name: 'Zacate', desc: 'Tequila Blanco, Concord Grape, Mosaic Hops, Bubbles', price: '20' },
-  { name: 'Makawi', desc: 'Sotol, Grapefruit, Nectarine, Eucalyptus', price: '19' },
-  { name: 'Key Largo', desc: 'Charanda Añejo, Celery, Key Lime', price: '19' },
-  { name: 'Mi Manera', desc: 'Tequila Reposado, Mango, Tarragon', price: '22' },
+  { name: 'Bikina', desc: 'Charanda Añejo, Badger Flame Beet, Scorpion Pepper, Paisilla', price: '20' },
+  { name: 'Makawi', desc: 'Sotol, Smoked Grapefruit, Nectarine, Eucalyptus', price: '19' },
+  { name: 'Martini Verde', desc: 'Vodka, Tomatillo and Poblano Brine, Cilantro', price: '22' },
+  { name: 'Poinsettia', desc: 'Gin, Blanc Vermouth, Cranberry Red Bitter', price: '21' },
+  { name: 'Mi Manera', desc: 'Tequila Reposado, Mango Eau de Vie, Tarragon', price: '23' },
   { name: 'Corajudo', desc: 'Licor 43, Pineapple Amaro, Cold Brew, Tonic', price: '20' },
-  { name: 'Chela Chinaloa', desc: 'Carta Blanca Lager, Koji Tomatoes, Black Vinegar, Oloroso', price: '17' },
-  { name: 'Chela Nana', desc: 'Carta Blanca Lager, Grilled Pineapple, Jalapeño — Available N/A', price: '17' },
+  { name: 'Chela Nana', desc: 'Carta Blanca Lager, Koji Grilled Pineapple, Jalapeño — Available N/A', price: '17' },
 ]
 
 const destiladosItems = [
@@ -85,8 +84,8 @@ const destiladosItems = [
 
 const beerItems = [
   { name: 'Carta Blanca', desc: 'Mexican Lager • Monterrey, MX • 12oz', price: '9' },
-  { name: 'Maine Beer Company, Lunch', desc: 'India Pale Ale • Freeport, ME', price: '11' },
-  { name: 'Monstruo de Agua, Nochtli', desc: 'Prickly Pear Golden Ale • CDMX, MX', price: '11' },
+  { name: 'Maine Beer Company, Lunch', desc: 'India Pale Ale • Freeport, ME • 16.9oz', price: '14' },
+  { name: 'Monstruo de Agua, Sugoi', desc: 'Lemongrass Golden Ale • CDMX, MX • 12oz', price: '11' },
   { name: "Carta Blanca 'Caguama'", desc: 'Mexican Lager • Monterrey, MX • 32oz', price: '26' },
 ]
 
@@ -288,6 +287,9 @@ export default function MenuOverlay({ isOpen, onClose, scrollToSection }: MenuOv
                 At Corima, our Tasting Menu consists of approximately 7-12 courses and is priced at $140 per person.
               </p>
               <p className="text-black mb-4" style={{ ...base }}>
+                As of January 5, 2027, our tasting menu will be $162 per person. We look forward to welcoming you to Corima.
+              </p>
+              <p className="text-black mb-4" style={{ ...base }}>
                 The menu is a seasonal expression of what Northern Mexican cuisine means to Chef Fidel Caballero rooted in tradition, shaped by place, but constantly evolving. The menu changes throughout the year, guided by what is freshest and most vibrant at the farmers market, allowing each dish to tell a story through technique, memory, and ingredients. We often refer to this approach as Progressive Mexican: respectful of heritage but open to reinterpretation and discovery.
               </p>
               <p className="text-black mb-2" style={{ ...base }}>
@@ -314,7 +316,7 @@ export default function MenuOverlay({ isOpen, onClose, scrollToSection }: MenuOv
               A La Carte
             </h2>
             <p className="text-black mb-6" style={{ ...base, fontSize: '14px', maxWidth: introMax }}>
-              Our a la carte menu changes with the seasons and market availability. Below is a sample menu from 7/16/26. Dishes are subject to change.
+              Our a la carte menu changes with the seasons and market availability. Below is a sample menu from 12/5/26. Dishes are subject to change.
             </p>
             <div className="flex flex-col">
               {alaCarteItems.map((item, i) => (
